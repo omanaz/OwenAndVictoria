@@ -1,0 +1,156 @@
+/* Basic body reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* NAV BAR CSS */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background: rgba(20, 20, 20, 0.7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-sizing: border-box;
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #00bcd4;
+  transform: translateY(-2px);
+}
+/* --- The Parallax Container --- */
+/* This is the div that holds the background image */
+.parallax-container {
+    /* This is the magic! 
+      'background-attachment: fixed' makes the background image stay
+      fixed relative to the viewport, while the rest of the content scrolls.
+    */
+    background-attachment: fixed;
+    
+    /* Set the background image */
+    /* I'm using a placeholder here. Replace this URL with your own image! */
+    background-image: url('splash_1.jpg');
+
+    /* These properties ensure the image covers the whole container,
+      is centered, and doesn't repeat.
+    */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    /* Set a height for the container. 
+      Using '80vh' (80% of the viewport height) makes it responsive.
+    */
+    min-height: 80vh;
+
+    /* Using flexbox to center the text content vertically and horizontally */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Add a subtle dark overlay for better text readability */
+    position: relative;
+    color: white;
+}
+
+/* This adds the dark overlay */
+.parallax-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+/* Styling for the title text inside the parallax section */
+.parallax-title {
+    font-size: 4.5rem;
+    font-weight: 700;
+    text-align: center;
+    /* A simple text shadow to make it pop */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    /* Ensure text is above the overlay */
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+/* --- The Content Sections --- */
+
+.title {
+    font-size: 4.5rem;
+    font-weight: 700;
+    text-align: center;
+    /* A simple text shadow to make it pop */
+    /* text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); */
+    /* Ensure text is above the overlay */
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+/* This is for the regular content blocks before and after the parallax section */
+.content-section {
+    padding: 60px 30px;
+    background-color: #ffffff;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.content-section-dark {
+    background-color: #f4f4f4;
+}
+
+.content-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.content-section p {
+    margin-bottom: 20px;
+}
+
+/* Make the title responsive on smaller screens */
+@media (max-width: 768px) {
+    .parallax-title {
+        font-size: 3rem;
+    }
+    .content-section h2 {
+        font-size: 2rem;
+    }
+}
+

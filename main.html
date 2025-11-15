@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Scrolling Effect</title>
+    <!-- Load the Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/main_style.css">
+</head>
+<body>
+
+    <!-- First Content Block -->
+    <header class="navbar">
+    <div class="logo">MySite</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <!-- The Parallax Section -->
+    <div class="parallax-container">
+        <h1 class="parallax-title">
+            Owen & Victoria
+        </h1>
+    </div>
+
+    <!-- Second Content Block -->
+    <div class="content-section content-section-dark">
+        <div style="max-width: 800px; margin: auto;">
+            <h2 class="title">You're Invited!</h2>
+            <p>
+                This is another content block, placed after the parallax section. The key property that
+                makes this work is <strong>background-attachment: fixed;</strong> in the CSS. This
+                tells the browser to keep the background image's position fixed relative to the viewport,
+                rather than scrolling with the element it's applied to.
+            </p>
+            <p>
+                Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+                Curabitur sodales ligula in libero. Sed dignissim lacinia nunc. Curabitur tortor. Pellentesque
+                nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem.
+                Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis,
+                luctus non, massa.
+            </p>
+            <p>
+                Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus dolor, scelerisque
+                non, ultrices et, elementum vel, nunc. Sed in lacus ut enim adipiscing aliquet. Nulla
+                venenatis. In pede mi, aliquet sit amet, euismod in, auctor ut, ligula.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
